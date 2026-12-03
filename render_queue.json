@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "next_id":  29,
+    "next_id":  30,
     "jobs":  [
                  {
                      "id":  1,
@@ -372,6 +372,26 @@
                      "started":  "2026-10-08T01:42:46",
                      "finished":  "2026-10-08T01:51:29",
                      "output":  "D:\\Meshes\\renders\\retina_sac_mosaic_48.mp4"
+                 },
+                 {
+                     "id":  29,
+                     "project":  "pyr",
+                     "name":  "holiday_card_still",
+                     "script":  "D:\\Meshes\\holiday_card\\card_render.py",
+                     "args":  [
+                                  "out=D:/Meshes/holiday_card/final_4200.png",
+                                  "res=4200",
+                                  "samples=64"
+                              ],
+                     "expect_minutes":  5,
+                     "status":  "queued",
+                     "note":  "One still, print size, for the Pyr holiday card. Same scene checked as stills at 1400 and 2100 px on 3 Dec: bulbs rainbow, 46 ornaments, framing 86 pct fill. About 90 s.",
+                     "added_by":  "christmas-lights chat",
+                     "added_on":  "AURELIUS",
+                     "added":  "2026-12-03T17:49:54",
+                     "started":  null,
+                     "finished":  null,
+                     "output":  null
                  }
              ]
 }

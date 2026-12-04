@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "next_id":  42,
+    "next_id":  43,
     "jobs":  [
                  {
                      "id":  1,
@@ -687,6 +687,37 @@
                      "added_by":  "christmas-lights chat",
                      "added_on":  "AURELIUS",
                      "added":  "2026-12-04T14:01:30",
+                     "started":  null,
+                     "finished":  null,
+                     "output":  null
+                 },
+                 {
+                     "id":  42,
+                     "project":  "pyr",
+                     "name":  "holiday_menorah_light_tall",
+                     "script":  "D:\\Meshes\\holiday_card\\card_render.py",
+                     "args":  [
+                                  "out=D:/Meshes/holiday_card/spin/menorah_light_tall.mp4",
+                                  "w=1080",
+                                  "h=1920",
+                                  "samples=32",
+                                  "fill=1.0",
+                                  "scene=D:/Meshes/holiday_card/cells/menorah2_scene.npz",
+                                  "color=#6fa8ff",
+                                  "snow=0",
+                                  "pal=flame",
+                                  "bulb=4.6",
+                                  "glow=1.25",
+                                  "lightup=1",
+                                  "frames=330",
+                                  "fps=30"
+                              ],
+                     "expect_minutes":  15,
+                     "status":  "queued",
+                     "note":  "Menorah lights one candle at a time: shamash first, then one a second, 11 s at 30 fps. Fixed camera. Beats 1, 25, 150, 320 checked as stills 4 Dec at 1280x720: lit, in frame, flames arrive in order, under 3 s a frame. PNG sequence, resumable.",
+                     "added_by":  "christmas-lights chat",
+                     "added_on":  "AURELIUS",
+                     "added":  "2026-12-04T14:01:38",
                      "started":  null,
                      "finished":  null,
                      "output":  null

@@ -384,12 +384,12 @@
                                   "samples=64"
                               ],
                      "expect_minutes":  5,
-                     "status":  "queued",
+                     "status":  "running",
                      "note":  "One still, print size, for the Pyr holiday card. Same scene checked as stills at 1400 and 2100 px on 3 Dec: bulbs rainbow, 46 ornaments, framing 86 pct fill. About 90 s.",
                      "added_by":  "christmas-lights chat",
                      "added_on":  "AURELIUS",
                      "added":  "2026-12-03T17:49:54",
-                     "started":  null,
+                     "started":  "2026-12-04T01:00:04",
                      "finished":  null,
                      "output":  null
                  }

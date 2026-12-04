@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "next_id":  30,
+    "next_id":  31,
     "jobs":  [
                  {
                      "id":  1,
@@ -392,6 +392,27 @@
                      "started":  "2026-12-04T01:00:04",
                      "finished":  "2026-12-04T01:00:35",
                      "output":  "D:/Meshes/holiday_card/final_4200.png"
+                 },
+                 {
+                     "id":  30,
+                     "project":  "pyr",
+                     "name":  "holiday_card_ct1",
+                     "script":  "D:\\Meshes\\holiday_card\\card_render.py",
+                     "args":  [
+                                  "out=D:\\Meshes\\holiday_card\\final_ct1_4200.png",
+                                  "res=4200",
+                                  "samples=64",
+                                  "scene=D:\\Meshes\\holiday_card\\cells\\ct1_scene.npz"
+                              ],
+                     "expect_minutes":  6,
+                     "status":  "queued",
+                     "note":  "One still, print size, fly CT1 card. Same scene checked as a still at 1400 px on 4 Dec: 305 bulbs, 40 ornaments in the crown, framing 86 pct. 9.2M faces.",
+                     "added_by":  "christmas-lights chat",
+                     "added_on":  "AURELIUS",
+                     "added":  "2026-12-04T10:27:04",
+                     "started":  null,
+                     "finished":  null,
+                     "output":  null
                  }
              ]
 }

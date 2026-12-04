@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "next_id":  32,
+    "next_id":  33,
     "jobs":  [
                  {
                      "id":  1,
@@ -435,6 +435,27 @@
                      "added_by":  "christmas-lights chat",
                      "added_on":  "AURELIUS",
                      "added":  "2026-12-04T10:27:13",
+                     "started":  null,
+                     "finished":  null,
+                     "output":  null
+                 },
+                 {
+                     "id":  32,
+                     "project":  "pyr",
+                     "name":  "holiday_card_dsgc",
+                     "script":  "D:\\Meshes\\holiday_card\\card_render.py",
+                     "args":  [
+                                  "out=D:\\Meshes\\holiday_card\\final_dsgc_4200.png",
+                                  "res=4200",
+                                  "samples=64",
+                                  "scene=D:\\Meshes\\holiday_card\\cells\\dsgc_scene.npz"
+                              ],
+                     "expect_minutes":  4,
+                     "status":  "queued",
+                     "note":  "One still, print size, direction selective ganglion cell card. Checked as a still at 1400 px on 4 Dec: 221 bulbs, 35 ornaments, axon runs off the top.",
+                     "added_by":  "christmas-lights chat",
+                     "added_on":  "AURELIUS",
+                     "added":  "2026-12-04T10:27:19",
                      "started":  null,
                      "finished":  null,
                      "output":  null

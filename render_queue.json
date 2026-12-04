@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "next_id":  31,
+    "next_id":  32,
     "jobs":  [
                  {
                      "id":  1,
@@ -410,6 +410,31 @@
                      "added_by":  "christmas-lights chat",
                      "added_on":  "AURELIUS",
                      "added":  "2026-12-04T10:27:04",
+                     "started":  null,
+                     "finished":  null,
+                     "output":  null
+                 },
+                 {
+                     "id":  31,
+                     "project":  "pyr",
+                     "name":  "holiday_card_sac",
+                     "script":  "D:\\Meshes\\holiday_card\\card_render.py",
+                     "args":  [
+                                  "out=D:\\Meshes\\holiday_card\\final_sac_4200.png",
+                                  "res=4200",
+                                  "samples=64",
+                                  "scene=D:\\Meshes\\holiday_card\\cells\\sac_scene.npz",
+                                  "color=#cfe6ff",
+                                  "pal=ice",
+                                  "bulb=2.2",
+                                  "snow=0"
+                              ],
+                     "expect_minutes":  4,
+                     "status":  "queued",
+                     "note":  "One still, print size, starburst snowflake card. Checked as a still at 1400 px on 4 Dec: icy cell, 330 sparkles, no wire. Soma is clipped white, known.",
+                     "added_by":  "christmas-lights chat",
+                     "added_on":  "AURELIUS",
+                     "added":  "2026-12-04T10:27:13",
                      "started":  null,
                      "finished":  null,
                      "output":  null

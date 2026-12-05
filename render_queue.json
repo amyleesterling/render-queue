@@ -430,12 +430,12 @@
                                   "snow=0"
                               ],
                      "expect_minutes":  4,
-                     "status":  "queued",
+                     "status":  "running",
                      "note":  "One still, print size, starburst snowflake card. Checked as a still at 1400 px on 4 Dec: icy cell, 330 sparkles, no wire. Soma is clipped white, known.",
                      "added_by":  "christmas-lights chat",
                      "added_on":  "AURELIUS",
                      "added":  "2026-12-04T10:27:13",
-                     "started":  null,
+                     "started":  "2026-12-05T01:01:38",
                      "finished":  null,
                      "output":  null
                  },

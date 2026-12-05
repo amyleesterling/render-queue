@@ -405,14 +405,14 @@
                                   "scene=D:\\Meshes\\holiday_card\\cells\\ct1_scene.npz"
                               ],
                      "expect_minutes":  6,
-                     "status":  "running",
+                     "status":  "done",
                      "note":  "One still, print size, fly CT1 card. Same scene checked as a still at 1400 px on 4 Dec: 305 bulbs, 40 ornaments in the crown, framing 86 pct. 9.2M faces.",
                      "added_by":  "christmas-lights chat",
                      "added_on":  "AURELIUS",
                      "added":  "2026-12-04T10:27:04",
                      "started":  "2026-12-05T01:00:05",
-                     "finished":  null,
-                     "output":  null
+                     "finished":  "2026-12-05T01:00:49",
+                     "output":  "D:\\Meshes\\holiday_card\\final_ct1_4200.png"
                  },
                  {
                      "id":  31,

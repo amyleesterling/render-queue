@@ -627,14 +627,14 @@
                                   "scene=D:\\Meshes\\holiday_card\\cells\\dsgc_scene.npz"
                               ],
                      "expect_minutes":  20,
-                     "status":  "running",
+                     "status":  "done",
                      "note":  "360 turn, 12 s at 30 fps, 1920x1080. Camera and studio lights orbit; framed for the widest moment. Turn mode checked as stills 4 Dec on CT1 wide (beats 1, 91, 136) and starburst tall (1, 46, 91): lit, in frame, about 2 s a frame. PNG sequence, resumable.",
                      "added_by":  "christmas-lights chat",
                      "added_on":  "AURELIUS",
                      "added":  "2026-12-04T10:32:34",
                      "started":  "2026-12-05T02:03:02",
-                     "finished":  null,
-                     "output":  null
+                     "finished":  "2026-12-05T02:09:49",
+                     "output":  "D:\\Meshes\\holiday_card\\spin\\dsgc_360_wide.mp4"
                  },
                  {
                      "id":  40,

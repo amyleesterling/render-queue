@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "next_id":  46,
+    "next_id":  47,
     "jobs":  [
                  {
                      "id":  1,
@@ -721,6 +721,26 @@
                      "started":  "2026-12-05T02:24:54",
                      "finished":  "2026-12-05T02:31:40",
                      "output":  "D:/Meshes/holiday_card/spin/menorah_light_tall.mp4"
+                 },
+                 {
+                     "id":  46,
+                     "project":  "retina",
+                     "name":  "wac_all_test",
+                     "script":  "D:\\Meshes\\retina_wac_still.py",
+                     "args":  [
+                                  "res=1200x630",
+                                  "samples=16",
+                                  "out=D:\\Meshes\\renders\\wac_all_test.png"
+                              ],
+                     "expect_minutes":  40,
+                     "status":  "queued",
+                     "note":  "TEST still first. All 943 known WACs (444 B/K cyan #5FE0E8, rest #2E6FD0), 50.5M faces after cleanup (8 scrambled meshes refetched, 22 pct of faces kept, checked on CPU at 0.44 um/px). Lit Principled, IOR 1.04, motion blur asserted off. Dry run 10 Dec on 40 cells: imports, lights, frames, depth on Y. Re-add of #43-45, which failed in 2 s because their args had been joined into one string.",
+                     "added_by":  "Pyr B/K Dendrites chat",
+                     "added_on":  "AURELIUS",
+                     "added":  "2026-12-10T08:01:55",
+                     "started":  null,
+                     "finished":  null,
+                     "output":  null
                  }
              ]
 }

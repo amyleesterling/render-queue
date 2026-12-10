@@ -721,24 +721,6 @@
                      "started":  "2026-12-05T02:24:54",
                      "finished":  "2026-12-05T02:31:40",
                      "output":  "D:/Meshes/holiday_card/spin/menorah_light_tall.mp4"
-                 },
-                 {
-                     "id":  45,
-                     "project":  "retina",
-                     "name":  "wac_all_tilt35",
-                     "script":  "D:/Meshes/retina_wac_still.py",
-                     "args":  [
-                                  "res=2400x1260,samples=64,tilt=35,out=D:\\Meshes\\renders\\wac_all_tilt35.png"
-                              ],
-                     "expect_minutes":  50,
-                     "status":  "failed",
-                     "note":  "Blog still, sheet leaned back 35 deg. All 943 known WACs (444 B/K highlighted cyan #5FE0E8, rest #2E6FD0), 50.5M faces after cleanup: 8 scrambled meshes refetched, 22 pct of faces kept, checked on the CPU at this frame\u0027s 0.44 um/px (every branch intact). Lit Principled, IOR 1.04, motion blur asserted off. Over 40M faces but a still with blur off (the 40M crash is VelocityModule). NOT yet seen rendered: the test job runs first; look at it before trusting the others.",
-                     "added_by":  "Pyr B/K Dendrites chat",
-                     "added_on":  "AURELIUS",
-                     "added":  "2026-12-09T21:20:39",
-                     "started":  "2026-12-10T01:00:52",
-                     "finished":  "2026-12-10T01:01:04",
-                     "output":  ""
                  }
              ]
 }

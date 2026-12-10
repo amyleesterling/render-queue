@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "next_id":  48,
+    "next_id":  49,
     "jobs":  [
                  {
                      "id":  1,
@@ -758,6 +758,27 @@
                      "added_by":  "Pyr B/K Dendrites chat",
                      "added_on":  "AURELIUS",
                      "added":  "2026-12-10T08:02:05",
+                     "started":  null,
+                     "finished":  null,
+                     "output":  null
+                 },
+                 {
+                     "id":  48,
+                     "project":  "retina",
+                     "name":  "wac_all_tilt35",
+                     "script":  "D:\\Meshes\\retina_wac_still.py",
+                     "args":  [
+                                  "res=2400x1260",
+                                  "samples=64",
+                                  "tilt=35",
+                                  "out=D:\\Meshes\\renders\\wac_all_tilt35.png"
+                              ],
+                     "expect_minutes":  50,
+                     "status":  "queued",
+                     "note":  "Blog still, tilted 35 deg. All 943 known WACs (444 B/K cyan #5FE0E8, rest #2E6FD0), 50.5M faces after cleanup (8 scrambled meshes refetched, 22 pct of faces kept, checked on CPU at 0.44 um/px). Lit Principled, IOR 1.04, motion blur asserted off. Dry run 10 Dec on 40 cells: imports, lights, frames, depth on Y. Re-add of #43-45, which failed in 2 s because their args had been joined into one string.",
+                     "added_by":  "Pyr B/K Dendrites chat",
+                     "added_on":  "AURELIUS",
+                     "added":  "2026-12-10T08:02:16",
                      "started":  null,
                      "finished":  null,
                      "output":  null

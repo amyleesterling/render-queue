@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "next_id":  51,
+    "next_id":  52,
     "jobs":  [
                  {
                      "id":  1,
@@ -758,6 +758,27 @@
                      "added_by":  "Pyr B/K Dendrites chat",
                      "added_on":  "AURELIUS",
                      "added":  "2026-12-18T09:51:23",
+                     "started":  null,
+                     "finished":  null,
+                     "output":  null
+                 },
+                 {
+                     "id":  51,
+                     "project":  "retina",
+                     "name":  "wac_all_tilt35",
+                     "script":  "D:\\Meshes\\retina_wac_still.py",
+                     "args":  [
+                                  "res=2400x1260",
+                                  "samples=64",
+                                  "tilt=35",
+                                  "out=D:\\Meshes\\renders\\wac_all_tilt35.png"
+                              ],
+                     "expect_minutes":  50,
+                     "status":  "queued",
+                     "note":  "Blog still, tilted 35 deg. All 943 known WACs (444 B/K cyan, rest blue), 49.2M faces. FULL dry run 18 Dec: 943 objects import in 112 s, depth on Y, camera placed, materials set, no render. Re-add of #46-48, which stopped at the face check because the import loop counted each renamed object twice (97.9M).",
+                     "added_by":  "Pyr B/K Dendrites chat",
+                     "added_on":  "AURELIUS",
+                     "added":  "2026-12-18T09:51:31",
                      "started":  null,
                      "finished":  null,
                      "output":  null

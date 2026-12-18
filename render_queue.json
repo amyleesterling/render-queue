@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "next_id":  49,
+    "next_id":  50,
     "jobs":  [
                  {
                      "id":  1,
@@ -721,6 +721,26 @@
                      "started":  "2026-12-05T02:24:54",
                      "finished":  "2026-12-05T02:31:40",
                      "output":  "D:/Meshes/holiday_card/spin/menorah_light_tall.mp4"
+                 },
+                 {
+                     "id":  49,
+                     "project":  "retina",
+                     "name":  "wac_all_test",
+                     "script":  "D:\\Meshes\\retina_wac_still.py",
+                     "args":  [
+                                  "res=1200x630",
+                                  "samples=16",
+                                  "out=D:\\Meshes\\renders\\wac_all_test.png"
+                              ],
+                     "expect_minutes":  40,
+                     "status":  "queued",
+                     "note":  "TEST still first. All 943 known WACs (444 B/K cyan, rest blue), 49.2M faces. FULL dry run 18 Dec: 943 objects import in 112 s, depth on Y, camera placed, materials set, no render. Re-add of #46-48, which stopped at the face check because the import loop counted each renamed object twice (97.9M).",
+                     "added_by":  "Pyr B/K Dendrites chat",
+                     "added_on":  "AURELIUS",
+                     "added":  "2026-12-18T09:51:14",
+                     "started":  null,
+                     "finished":  null,
+                     "output":  null
                  }
              ]
 }
